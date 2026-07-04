@@ -1,0 +1,30 @@
+:root {
+  --ink: #101418;
+  --panel: #161c22;
+  --panel-2: #1c242c;
+  --line: #2a333c;
+  --text: #dfe6ec;
+  --text-dim: #8a97a3;
+  --amber: #e8a33d;
+  --teal: #4fb8a8;
+  --red: #d9604f;
+  --blue: #5b8ff0;
+
+  --font-display: 'IBM Plex Mono', 'SFMono-Regular', Menlo, monospace;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: var(--ink);
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+::selection { background: var(--amber); color: var(--ink); }
+
+.scrollbar::-webkit-scrollbar { width: 8px; }
+.scrollbar::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
